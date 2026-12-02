@@ -1,0 +1,173 @@
+// Grace Way Stores — product catalogue
+// Edit this list to add, remove, or change items. Prices are in Naira (₦).
+// "image" is a direct photo URL — swap it for your own product photo any time.
+
+const PRODUCTS = [
+  // Perfumes & Colognes
+  {
+    id: "pf-01",
+    name: "Oud Noir Eau de Parfum",
+    category: "Perfumes & Colognes",
+    price: 45000,
+    note: "50ml · deep oud & amber",
+    image: "https://images.pexels.com/photos/12402362/pexels-photo-12402362.jpeg?auto=compress&cs=tinysrgb&w=800",
+  },
+  {
+    id: "pf-02",
+    name: "Citrus Bloom Cologne",
+    category: "Perfumes & Colognes",
+    price: 32000,
+    note: "100ml · bergamot & neroli",
+    image: "https://images.pexels.com/photos/11705153/pexels-photo-11705153.jpeg?auto=compress&cs=tinysrgb&w=800",
+  },
+  {
+    id: "pf-03",
+    name: "Velvet Rose Parfum",
+    category: "Perfumes & Colognes",
+    price: 38500,
+    note: "50ml · rose & musk",
+    image: "https://images.pexels.com/photos/35825554/pexels-photo-35825554.jpeg?auto=compress&cs=tinysrgb&w=800",
+  },
+  {
+    id: "pf-04",
+    name: "Sandalwood Intense",
+    category: "Perfumes & Colognes",
+    price: 41000,
+    note: "75ml · sandalwood & vetiver",
+    image: "https://images.pexels.com/photos/3785784/pexels-photo-3785784.jpeg?auto=compress&cs=tinysrgb&w=800",
+  },
+  {
+    id: "pf-05",
+    name: "Signature No.9 Cologne",
+    category: "Perfumes & Colognes",
+    price: 29500,
+    note: "100ml · leather & spice",
+    image: "https://images.pexels.com/photos/34089129/pexels-photo-34089129.jpeg?auto=compress&cs=tinysrgb&w=800",
+  },
+  {
+    id: "pf-06",
+    name: "White Musk Eau Fraiche",
+    category: "Perfumes & Colognes",
+    price: 26000,
+    note: "60ml · clean musk",
+    image: "https://images.pexels.com/photos/8553210/pexels-photo-8553210.jpeg?auto=compress&cs=tinysrgb&w=800",
+  },
+
+  // Lotions & Creams
+  {
+    id: "lc-01",
+    name: "Shea & Cocoa Body Butter",
+    category: "Lotions & Creams",
+    price: 12500,
+    note: "500ml jar · deep moisture",
+    image: "https://images.pexels.com/photos/13794471/pexels-photo-13794471.jpeg?auto=compress&cs=tinysrgb&w=800",
+  },
+  {
+    id: "lc-02",
+    name: "Brightening Glow Lotion",
+    category: "Lotions & Creams",
+    price: 15000,
+    note: "400ml · vitamin C",
+    image: "https://images.pexels.com/photos/7005938/pexels-photo-7005938.jpeg?auto=compress&cs=tinysrgb&w=800",
+  },
+  {
+    id: "lc-03",
+    name: "Vanilla Silk Body Cream",
+    category: "Lotions & Creams",
+    price: 11000,
+    note: "300ml · light finish",
+    image: "https://images.pexels.com/photos/34089130/pexels-photo-34089130.jpeg?auto=compress&cs=tinysrgb&w=800",
+  },
+  {
+    id: "lc-04",
+    name: "Night Repair Face Cream",
+    category: "Lotions & Creams",
+    price: 18500,
+    note: "50ml · overnight care",
+    image: "https://images.pexels.com/photos/29675497/pexels-photo-29675497.jpeg?auto=compress&cs=tinysrgb&w=800",
+  },
+  {
+    id: "lc-05",
+    name: "Coconut Milk Lotion",
+    category: "Lotions & Creams",
+    price: 9500,
+    note: "400ml · everyday hydration",
+    image: "https://images.pexels.com/photos/8450248/pexels-photo-8450248.jpeg?auto=compress&cs=tinysrgb&w=800",
+  },
+
+  // Shoes
+  {
+    id: "sh-01",
+    name: "Classic Leather Loafers",
+    category: "Shoes",
+    price: 55000,
+    note: "sizes 39–45",
+    image: "https://images.pexels.com/photos/20298286/pexels-photo-20298286.jpeg?auto=compress&cs=tinysrgb&w=800",
+  },
+  {
+    id: "sh-02",
+    name: "Everyday Canvas Sneakers",
+    category: "Shoes",
+    price: 32000,
+    note: "sizes 38–45",
+    image: "https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg?auto=compress&cs=tinysrgb&w=800",
+  },
+  {
+    id: "sh-03",
+    name: "Suede Chelsea Boots",
+    category: "Shoes",
+    price: 62000,
+    note: "sizes 40–45",
+    image: "https://images.pexels.com/photos/10658185/pexels-photo-10658185.jpeg?auto=compress&cs=tinysrgb&w=800",
+  },
+  {
+    id: "sh-04",
+    name: "Strap Sandals",
+    category: "Shoes",
+    price: 24000,
+    note: "sizes 37–42",
+    image: "https://images.pexels.com/photos/18212364/pexels-photo-18212364.jpeg?auto=compress&cs=tinysrgb&w=800",
+  },
+  {
+    id: "sh-05",
+    name: "Court Sneakers",
+    category: "Shoes",
+    price: 38000,
+    note: "sizes 38–44",
+    image: "https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg?auto=compress&cs=tinysrgb&w=800",
+  },
+
+  // Bags
+  {
+    id: "bg-01",
+    name: "Structured Tote Bag",
+    category: "Bags",
+    price: 34000,
+    note: "vegan leather",
+    image: "https://images.pexels.com/photos/2433862/pexels-photo-2433862.jpeg?auto=compress&cs=tinysrgb&w=800",
+  },
+  {
+    id: "bg-02",
+    name: "Crossbody Mini Bag",
+    category: "Bags",
+    price: 26500,
+    note: "adjustable strap",
+    image: "https://images.pexels.com/photos/3777932/pexels-photo-3777932.jpeg?auto=compress&cs=tinysrgb&w=800",
+  },
+  {
+    id: "bg-03",
+    name: "Weekend Duffel Bag",
+    category: "Bags",
+    price: 47000,
+    note: "canvas & leather trim",
+    image: "https://images.pexels.com/photos/6650009/pexels-photo-6650009.jpeg?auto=compress&cs=tinysrgb&w=800",
+  },
+  {
+    id: "bg-04",
+    name: "Office Laptop Bag",
+    category: "Bags",
+    price: 41500,
+    note: "fits up to 15\"",
+    image: "https://images.pexels.com/photos/19711183/pexels-photo-19711183.jpeg?auto=compress&cs=tinysrgb&w=800",
+  },
+];
